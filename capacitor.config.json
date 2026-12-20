@@ -1,0 +1,6 @@
+{
+  "appId": "vn.vietsubaipro.app",
+  "appName": "Vietsub AI Pro",
+  "webDir": "public",
+  "server": { "androidScheme": "https" }
+}
