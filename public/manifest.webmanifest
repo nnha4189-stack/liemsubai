@@ -1,0 +1,9 @@
+{
+  "name": "Vietsub AI Pro",
+  "short_name": "Vietsub AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "icons": []
+}
